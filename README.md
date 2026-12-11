@@ -10,7 +10,7 @@ Read the rendered versions at **[cc4.marketing/library](https://cc4.marketing/li
 
 ## Directory
 
-26 entries across 9 categories.
+27 entries across 9 categories.
 
 | Category | Name | Type | Access | What it does |
 | --- | --- | --- | --- | --- |
@@ -39,6 +39,7 @@ Read the rendered versions at **[cc4.marketing/library](https://cc4.marketing/li
 | Competitive Research | [Last 30 Days](competitive/last-30-days.md) | Skill | Paid | Read what people actually said about a tool or trend in the last month. |
 | Project & Ops | [Content Calendar Scaffold](project-ops/content-calendar-scaffold.md) | Slash Command | Free | Build a 90 day rolling content calendar from a short description. |
 | Project & Ops | [Marketing MCP Starter](project-ops/marketing-mcp-starter.md) | MCP Server | Free | A starter set of MCP servers marketers actually use with Claude Code. |
+| Project & Ops | [Lead Scorer CRM List Inventory](project-ops/lead-scorer-crm-list-inventory.md) | MCP Server | Free | See which prospect lists are available to the connected workspace before planning outreach. |
 | Project & Ops | [Campaign Review Dashboard](project-ops/campaign-review.md) | Skill | Paid | Turn a campaign folder into one HTML page a client can review in full. |
 
 ## How to use an entry
