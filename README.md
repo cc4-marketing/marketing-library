@@ -31,6 +31,7 @@ Read the rendered versions at **[cc4.marketing/library](https://cc4.marketing/li
 | Email & Lifecycle | [Resend Setup Audit](email/resend-setup-audit.md) | Prompt | Free | Audit your Resend setup end to end: domain, DMARC, tracking, and broadcast hygiene. |
 | Social & Community | [LinkedIn Post from Notes](social/linkedin-post-from-notes.md) | Slash Command | Free | Draft a LinkedIn post from rough bullet notes, with a hook and CTA. |
 | Social & Community | [Weekly Social Plan](social/weekly-social-plan.md) | Slash Command | Free | Turn your content pillars into a 7 day social plan with hooks and CTAs. |
+| Social & Community | [TokPortal Account Quote](social/tokportal-account-quote.md) | MCP Server | Free | Check the upfront cost, recurring terms and workspace balance for one managed account. |
 | Reporting & Dashboards | [Monthly Report Outline](reporting/monthly-report-outline.md) | Slash Command | Free | Produce an executive monthly marketing report outline leaders will read. |
 | Reporting & Dashboards | [Weekly Metrics Summary](reporting/weekly-metrics-summary.md) | Prompt | Free | Turn a metrics CSV into a plain language weekly readout with deltas. |
 | Reporting & Dashboards | [Slide Deck Builder](reporting/slide-deck-builder.md) | Skill | Paid | Build and edit real PowerPoint decks, not markdown, for pitches and readouts. |
